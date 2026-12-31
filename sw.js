@@ -11,7 +11,8 @@
   address for a newer copy and uses it the NEXT time you open the app.
 */
 const STORE = "workout-tracker-files";                 // name of the saved copy on the device
-const FILES = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
+const FILES = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "emoji/fire.webp"];
+// The other moving emoji are saved the first time the app shows or loads them
 
 // First visit: save a copy of every file
 self.addEventListener("install", e => {
