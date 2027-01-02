@@ -2,13 +2,22 @@
 
 Copyright (c) 2026 Torrell Williams. All rights reserved.
 
-A private workout tracker with 274 animated exercises. It runs in a web browser, installs on a phone like an app and works offline. It has no accounts, no cloud storage and no tracking. Workouts stay on the device you log them on.
+A private workout tracker with 277 animated exercises. It runs in a web browser, installs on a phone like an app and works offline. It has no accounts, no cloud storage and no tracking. Workouts stay on the device you log them on.
 
-**Version 1.1.0** (Dec 31, 2026)
+**Version 1.2.0** (Jan 1, 2027)
 
 ---
 
-## What's new in 1.1.0
+## What's new in 1.2.0
+
+- **Back swipe on Android:** swiping back or pressing the back button goes to the previous screen. Only Home closes the app.
+- **Five new climbers:** pick one in Settings under **Your climber**, in any of six skin tones. The RCW climber is still there.
+- **Smoother climber movement:** elbows, ankles, feet and ears were corrected on every climber.
+- **Three new exercises:** 7-7-10 (search "7710"), Forearm curl and Single-arm cable curl.
+- **Iso search:** type "iso" to find exercises you do one arm or one leg at a time.
+- **How to do it** now starts closed.
+
+## What was new in 1.1.0
 
 - **Goals:** set targets for exercises, body weight and days a week, and watch your climber go up the mountain as you reach them.
 - **Last week's workout:** the Workout tab shows what you did on the same day last week. Add one exercise or all of them with a tap.
@@ -45,7 +54,7 @@ This uses GitHub Pages, which is free for public repositories. You only do this 
 
 **Get the files ready**
 
-1. Right-click the `workout-tracker-v1.1.0.zip` file, choose **Extract All**, then **Extract**.
+1. Right-click the `workout-tracker-v1.2.0.zip` file, choose **Extract All**, then **Extract**.
 2. Open the folder that appears, then open the `workout-tracker` folder inside it. You should see 8 files and a folder named `emoji`. Leave this window open.
 
 **Make the repository** (a project folder on GitHub)
