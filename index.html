@@ -217,7 +217,7 @@ a{color:inherit;text-underline-offset:3px}.src{margin:0;padding-left:20px;displa
 // Name under which everything is saved in this browser. Never change it,
 // or people would lose sight of what they already saved.
 const KEY = "workout-tracker-v1";
-const VERSION = "1.2.0";                                        // shown at the bottom of Settings
+const VERSION = "1.2.1";                                        // shown at the bottom of Settings
 
 // Body areas, in the order shown, each with its color.
 const AREAS = {
@@ -1702,9 +1702,10 @@ N("ohtrimach","Overhead triceps machine","arms","mc",1,"Triceps",["tri"],{x:"sea
  "Works the triceps with your arms overhead, where they get a bigger stretch.",
  ["Set the seat so your elbows line up with the machine's hinge.","Hold the handles behind your head with your elbows pointing up.","Breathe out and straighten your arms.","Return slowly until you feel a stretch.","Don't arch your back or let your elbows drift wide."]);
 N("singlepushdown","Single-arm triceps cable pulldown","arms","cb",1,"Triceps",["tri"],{from:"pushdown",x:"one arm tricep pushdown unilateral",
- p:[{hip:[92,99.2],t:173,foot:[92,176],arm:[2,112],arm2:[4,8]},{arm:[-2,8]}]},
+ // The upper arm stays still at the side. Only the forearm moves: elbow bent to 90 degrees, then the arm fully straight.
+ p:[{hip:[46,100],t:166,foot:[52,176],arm:[-14,76],arm2:[-2,8]},{arm:[-14,-14]}]},
  "Helps you feel each triceps and evens out both arms.",
- ["Clip a single handle to a high cable.","Tuck your elbow against your side.","Breathe out and push down until your arm is straight.",SWITCH,"Don't let your elbow swing forward."]);
+ ["Clip a single handle to a high cable. Face it and take a step back.","Lean forward slightly from your hips with your back straight. Bring your elbow up and back until your upper arm is in line with your body, bent to a right angle.","Breathe out and push down until your arm is fully straight. Only your forearm moves, and your upper arm stays in line with your body.",SWITCH,"Don't let your elbow swing forward."]);
 N("singlecablecurl","Single-arm cable curl","arms","cb",1,"Biceps",["bi"],{from:"cablecurl",x:"single cable curls bicep one arm unilateral",
  p:[{...STAND,arm:[4,24],arm2:[-4,6]},{arm:[10,146]}],eqf:j=>grip(j.hand)},
  "Each arm works alone, so the stronger one can't help.",
